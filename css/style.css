@@ -1,0 +1,53 @@
+img:hover {
+    transform: scale(1.1)
+}
+
+.bebidas{
+    font-size: 40px;
+}
+
+.pratos{
+    font-size: 40px; 
+}
+
+.sobremesas{
+    font-size: 40px;
+}
+
+body {
+    background-color:#eeddc2;
+    text-align: center;
+  }
+ 
+  h1 {
+    text-align: center;
+    color: #6e3f1f;
+  }
+
+  table {
+    background: #c5a5a5;
+  }
+  
+  th {
+    background: #dda987;
+    color: #fff;
+    text-align: center;
+  }
+  
+  td {
+    padding: 15px;
+    border-bottom: 1px solid #aa9069;
+  }
+  
+  tr:nth-child(even) {
+    background: #f7e4ce;
+  }
+  
+img {
+    border-radius: 10px;
+}
+
+img:hover {
+transform: scale(1.5);
+
+}

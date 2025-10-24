@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Cardapio Monsieur Ramon</title>
+</head>
+<body>
+   <h1>Monsieur Ramon</h1>
+   <br>
+   <table border="2">
+    <tr>
+      <th>Prato</th>
+      <th>Descrição</th>
+      <th>Preço</th>
+      <th>Imagem</th>
+    </tr>  
+    <tr>
+        <tr>
+            <td class="pratos" colspan="4">Pratos</td>
+        </tr>
+        <td>Pizza</td>
+        <td> Possui uma borda alta e rústica, assada em alta temperatura. Está coberta por uma camada uniforme de pepperoni com as bordas crocantes, sobre queijo e molho.</td>
+        <td>R$ 65,00</td>
+        <td><img src="img/pizza.webp" width="150px"></td>
+    </tr>
+    <tr>
+        <td>Hambúrguer triplo de carne e queijo.</td>
+        <td>Três camadas de carne suculenta com bastante queijo cheddar derretido, servidas em um pão brioche simples e tostado. Um visual clássico e robusto.</td>   
+        <td>R$ 35,00</td>
+        <td><img src="img/hamburguer.jpg" width="120px"></td>
+    </tr>
+    <tr>
+        <td>Batata no cone</td>
+        <td>Batatas crocantes no cone, cobertas com cheddar cremoso e bacon crocante. Um lanche rápido, delicioso e cheio de sabor.</td>
+        <td>R$ 15,00</td>
+        <td><img src="img/batata frita.jpeg" width="150px"></td>
+    </tr>
+   <br>
+    <tr>
+        <td>Picanha</td>
+        <td>Corte nobre, suculento e macio, grelhado no ponto perfeito para realçar todo o sabor da picanha. Servida com aquele toque de sal grosso e o aroma irresistível da brasa, é a escolha ideal pra quem não abre mão de uma carne de respeito.</td>
+        <td>R$ 45,00</td>
+        <td><img src="img/picanha.jpg" width="120px"></td>
+    </tr>
+    <tr>
+        <td>Macarrão carbonara</td>
+        <td>Macarrão quentinho e no ponto, com molho super cremoso, queijo derretido e a proteína da sua escolha. Um prato prático, saboroso e feito na hora pra matar a fome com estilo.</td>   
+        <td>R$ 25,00</td>
+        <td><img src="img/macarrao.jpg" width="120px"></td>
+    </tr>
+    
+    <tr>
+        <td class="bebidas" colspan="4">Bebidas</td>
+    </tr>
+    <tr>
+        <td>Refri</td>
+        <td>Fanta lata 300ml</td>
+        <td>R$ 3,00</td>
+        <td><img src="img/fanta.webp" width="150px"></td>
+    </tr>
+    <tr>
+        <td>Água mineral</td>
+        <td>Com ou sem gás, sempre geladinha</td>
+        <td>3,50</td>
+        <td><img src="img/agua.webp" width="150px"></td>
+    </tr>
+    <tr>
+        <td>Suco Del Valle</td>
+        <td>Suco Del Valle de variados sabores.</td>   
+        <td>R$ 6,00</td>
+        <td><img src="img/del valle.webp" width="120px"></td>
+    </tr>
+    <tr>
+
+        <tr>
+            <td class="sobremesas" colspan="4">Sobremesas</td>
+        </tr>
+        <td>Pudim</td>
+        <td>O clássico que nunca sai de moda! Pudim lisinho, cremoso e com calda dourada de caramelo — feito com leite condensado e aquele toque caseiro que derrete na boca.</td>
+        <td>R$ 8,00</td>
+        <td><img src="img/pudim.webp" width="150px"></td>
+    </tr>
+    <tr>
+        <td>Mousse de Maracujá</td>
+        <td>Leve, cremoso e com o azedinho perfeito do maracujá! Uma sobremesa refrescante e irresistível, feita na medida certa pra adoçar o seu dia..</td>
+        <td>R$ 10,00</td>
+        <td><img src="img/mousse.jpg" width="150px"></td>
+    </tr>
+    <tr>
+        <td>Pavê de chocolate</td>
+        <td>Camadas cremosas de chocolate com biscoito maisena, feito com muito carinho e sabor de infância. Uma sobremesa clássica, irresistível e perfeita pra qualquer momento.</td>   
+        <td>1 por R$ 8, ou 3 por R$ 24.</td>
+        <td><img src="img/pave.jpg" width="150px"></td>
+    </tr>
+    <tr>
+        <td>Petit gâteau com sorvete</td>
+        <td> Clássico e irresistível! Bolinho de chocolate com casquinha por fora e recheio cremoso por dentro, servido quentinho ao lado de uma bola de sorvete de creme. A combinação perfeita de quente e frio, doce e intenso uma explosão de sabor a cada colherada.</td>
+        <td>R$ 18,00</td>
+        <td><img src="img/petit.jpg" width="150px"></td>
+    </tr>   
+    <tr>
+        <td colspan="4">Taxa de serviço: 10%</td>
+    </tr>
+   </table> 
+   <!-- Plugin VLibras -->
+   <div vw class="enabled">
+    <div vw-access-button class="active"></div>
+    <div vw-plugin-wrapper>
+        <div class="vw-plugin-top-wrapper"></div>
+    </div>
+</div>
+<script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+<script>
+    new window.VLibras.Widget('https://vlibras.gov.br/app');
+</script>
+</body>
+</html>
